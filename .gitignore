@@ -1,0 +1,7 @@
+
+# Large raw data — do not push
+*.csv
+*.xlsx
+approved_applications/
+ONSPD_MAY_2025/
+statistical-gis-boundaries-london/
